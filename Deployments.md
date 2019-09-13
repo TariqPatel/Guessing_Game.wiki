@@ -1,1 +1,1 @@
-Welcome to the Guessing_Game wiki!
+This is how we deploy this game
